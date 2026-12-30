@@ -1,7 +1,17 @@
 # 给 AI 的规则：JWC 咖啡周末班三页设计版
 
-这是设计稿网站，不是正式网站。推到 `main` 后，线上网页会自动更新，通常一两分钟。
+这是设计稿网站，不是正式网站。推到 `main` 后，那个仓库的线上网页会自动更新，通常一两分钟。
 你在帮设计师改画面。用设计师的语言回答，少用技术词。
+
+## 开始前：你能不能推到这个仓库？
+
+- 能推：直接改，推到 `main`。
+- 不能推（多数情况）：不用等权限，复制一份来改。
+  1. 用设计师自己的 GitHub 账号 fork 这个仓库。
+  2. 在 fork 里打开 GitHub Pages：Settings → Pages → Deploy from a branch → `main`，文件夹选 `/ (root)`。
+  3. 改 fork 里的文件，推到 fork 的 `main`。
+  4. 线上网址是 `https://<设计师的用户名>.github.io/jwc-coffee-landing-design/`。确认打得开，再把网址给设计师，由设计师发给 Lucas。
+- 设计师没有 GitHub 账号：下载 https://github.com/lucaseng-star/jwc-coffee-landing-design/archive/refs/heads/main.zip ，在电脑上改，用浏览器打开 HTML 看效果，改完把整个文件夹压缩后发给 Lucas。
 
 ## 文件
 
@@ -59,4 +69,4 @@
 4. commit 讯息写清楚改了哪一段，例如「1-2 照片换大」，然后推到 `main`。
 5. 把线上网址给设计师看。改坏了就用 `git revert` 退回。
 
-线上网址：https://lucaseng-star.github.io/jwc-coffee-landing-design/
+原版线上网址：https://lucaseng-star.github.io/jwc-coffee-landing-design/
